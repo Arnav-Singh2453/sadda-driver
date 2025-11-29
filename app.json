@@ -1,0 +1,53 @@
+{
+  "expo": {
+    "name": "Driver Dashboard",
+    "slug": "driver-dashboard",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "This app needs location access to track driver position for route monitoring.",
+        "NSLocationAlwaysAndWhenInUseUsageDescription": "This app needs location access to track driver position for route monitoring."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_BACKGROUND_LOCATION"
+      ]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-location",
+        {
+          "locationAlwaysAndWhenInUsePermission": "Allow Driver Dashboard to use your location for route tracking.",
+          "locationAlwaysPermission": "Allow Driver Dashboard to use your location for route tracking.",
+          "locationWhenInUsePermission": "Allow Driver Dashboard to use your location for route tracking.",
+          "isIosBackgroundLocationEnabled": true,
+          "isAndroidBackgroundLocationEnabled": true
+        }
+      ]
+    ],
+    "extra": {
+      "mongo": {
+        "dataApiUrl": "", 
+        "apiKey": "",
+        "database": "sih-tracking",
+        "dataSource": "Cluster0"
+      },
+      "eas": {
+        "projectId": ""
+      }
+    }
+  }
+}
